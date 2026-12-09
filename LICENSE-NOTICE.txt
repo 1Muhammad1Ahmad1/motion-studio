@@ -1,0 +1,23 @@
+MOTION STUDIO 1.0: LICENCE AND ATTRIBUTION NOTICE
+
+Motion Studio is free software for personal use. It runs entirely on your computer.
+
+It includes third-party components under their own licences. Full texts are in the "licenses" folder of the
+installation:
+
+- Microsoft Rocketbox avatar library: MIT License, Copyright (c) Microsoft Corporation.
+  https://github.com/microsoft/Microsoft-Rocketbox
+- Electron (MIT) and Chromium (BSD-style and others): licenses\electron-LICENSE, licenses\electron-LICENSES.chromium.html
+- Three.js (MIT), React (MIT), Ajv (MIT)
+- Kokoro TTS model (Apache-2.0), kokoro-onnx (MIT), Piper voices (MIT/CC-BY per voice, see MODEL_LICENSES.md),
+  MMS Urdu (CC-BY-NC 4.0, non-commercial), Matcha-TTS / Vocos (MIT), faster-whisper (MIT) with the Whisper small
+  model (MIT), OpenCV + YuNet face detection (Apache-2.0 / MIT), ONNX Runtime (MIT), NumPy (BSD),
+  espeak-ng via espeakng-loader / phonemizer (GPL-3.0)
+- CPython 3.12 embeddable runtime (PSF License)
+- FFmpeg 9.0.1 (gyan.dev full build, GPL-3.0). Source: https://ffmpeg.org, build info: https://www.gyan.dev/ffmpeg/builds/
+- Optional, installed separately by you: Ollama (MIT) and the qwen3:4b-instruct model (Apache-2.0).
+
+Some voice models carry non-commercial terms (see licenses\MODEL_LICENSES.md). Check them before using videos
+commercially.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

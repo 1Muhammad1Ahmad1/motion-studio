@@ -1,0 +1,7 @@
+SHA-256 checksums, Motion Studio 1.0.0 installer (built 2026-11-27 02:29)
+a889a4e6ad3a6cf279e2a8c7f58538ef594043416733c857cb1641f4e0eb6741  MotionStudio-1.0.0-Setup.exe
+37845289a7db6aceb8c4a4018f3dbeb31e0048be52ec5d78a008de1cb91ef061  MotionStudio-1.0.0-Setup-1.bin
+
+SHA-256 checksums, Motion Studio 1.0.1 installer (built 2026-12-09)
+7799ca7cd72be6343f3af6893b886fa2162a423cefc8b14609907a0dd287f140 *MotionStudio-1.0.1-Setup.exe
+3366e2829b30d879d9374ab4550a9139b692c1e337fffc4bf256f3c63173caf3 *MotionStudio-1.0.1-Setup-1.bin
